@@ -17,12 +17,13 @@ build:
   number: 0
   noarch: python
   script:
+    # no --check-build-dependencies as upstream uses `==` in `build-system.requires`
     - ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation --disable-pip-version-check
 
 requirements:
   host:
     - hatchling >=1.33.0
-    - packaging >=26.0
+    - packaging >=26.4
     - pathspec >=1.1.1
     - pip
     - pluggy >=1.7.0
