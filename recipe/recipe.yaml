@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "8.0.0"
+  version: "8.0.1"
   python_check_max: "3.15"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/c/croniter/croniter-${{ version }}.tar.gz
-  sha256: ab1609fab7e4f2f79c20d0ec1c4cd498d757171fd0408901b1ee4e5839073cb7
+  sha256: 87c659e535f9b761726f2d8f116c73f954810d023ea37ba0e95d8b6d5a137b34
 
 build:
   number: 0
